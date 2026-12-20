@@ -21,7 +21,7 @@ jobs:
       - name: Extract GemtrisGoBot
         run: |
           if [ ! -f app/build.gradle.kts ]; then
-            unzip -o GemtrisGoBot.zip
+            unzip -o "GemtrisGoBot (1).zip"
           fi
           test -f app/build.gradle.kts
 
